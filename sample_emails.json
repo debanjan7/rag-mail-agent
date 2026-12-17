@@ -1,0 +1,5 @@
+[
+  {"id":"m-001","subject":"Design review","sender":"alex@example.com","date":"2025-02-01","body":"The design review is Thursday. Send the API proposal by Wednesday."},
+  {"id":"m-002","subject":"API proposal","sender":"sam@example.com","date":"2025-02-02","body":"The API proposal includes OAuth2 authentication and rate limiting."},
+  {"id":"m-003","subject":"Launch readiness","sender":"alex@example.com","date":"2025-02-04","body":"The launch is blocked until the security review is complete."}
+]
